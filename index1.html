@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Sa Aking Mahal</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body{
+        background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+        color:#333;
+    }
+
+    header{
+        height:100vh;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        color:white;
+        background: rgba(0,0,0,0.2);
+    }
+
+    header h1{
+        font-size:4rem;
+        margin-bottom:10px;
+    }
+
+    header p{
+        font-size:1.3rem;
+    }
+
+    .heart{
+        font-size:60px;
+        animation: beat 1s infinite;
+    }
+
+    @keyframes beat{
+        0%,100%{transform:scale(1);}
+        50%{transform:scale(1.2);}
+    }
+
+    section{
+        padding:60px 20px;
+        max-width:1100px;
+        margin:auto;
+    }
+
+    .gallery{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:20px;
+    }
+
+    .gallery img{
+        width:100%;
+        height:300px;
+        object-fit:cover;
+        border-radius:20px;
+        box-shadow:0 5px 15px rgba(0,0,0,.2);
+    }
+
+    .letter{
+        background:white;
+        padding:40px;
+        border-radius:20px;
+        box-shadow:0 5px 20px rgba(0,0,0,.15);
+        line-height:1.8;
+    }
+
+    footer{
+        text-align:center;
+        padding:30px;
+        color:white;
+        background:rgba(0,0,0,.2);
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="heart">❤️</div>
+    <h1>Para sayo MA</h1>
+    <p>Ang aking pinakamagandang kuwento ay nagsimula nang makilala kita.</p>
+</header>
+
+<section>
+    <h2 style="text-align:center; margin-bottom:30px;">
+        📸 Mga Alaala Natin
+    </h2>
+
+    <div class="gallery">
+        <img src="c:\Users\Elgene\Downloads\472717796_907696254783743_107925029875011031_n.jpg" alt="Couple 1">
+
+        <img src="c:\Users\Elgene\Downloads\472688557_907340468152655_2291732202776953590_n.jpg" alt="Couple 2">
+
+        <img src="c:\Users\Elgene\Downloads\606547977_122325907022002947_5170503753042989239_n.jpg" alt="Couple 3">
+    </div>
+</section>
+
+<section>
+    <div class="letter">
+        <h2>💌 Sulat ko para sayo 💌</h2>
+        <br>
+
+        <p>
+            Ma,
+        </p>
+
+        <p>
+            Salamat sa pagdating sa buhay ko. Sa bawat araw na kasama kita,
+            mas lalo kong nauunawaan kung gaano kaganda ang magmahal at mahalin.
+            Ikaw ang dahilan kung bakit mas masaya ang bawat umaga at mas payapa
+            ang bawat gabi.
+        </p>
+
+        <p>
+            Hindi man tayo perpekto, pinipili pa rin kitang mahalin araw-araw.
+            Sa mga tawa, luha, tagumpay, at pagsubok, gusto kong ikaw pa rin
+            ang kasama ko.
+        </p>
+
+        <p>
+            Pangako ko na patuloy kitang mamahalin, rerespituhin, at
+            pahahalagahan. Ikaw ang aking pahinga, inspirasyon, at tahanan.
+        </p>
+
+        <p>
+            Mahal na mahal kita ngayon, bukas, at habang buhay.
+        </p>
+
+        <br>
+
+        <p>
+            Nagmamahal,<br>
+            <strong>Iyong Papang❤️</strong>
+        </p>
+    </div>
+</section>
+
+<footer>
+    ❤️ Forever & Always ❤️
+</footer>
+
+</body>
+</html>
